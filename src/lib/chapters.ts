@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { SERIES_PLAN } from "@/content/chapters/seriesPlan";
 import { chapter1 } from "@/content/chapters/chapter1";
+import { chapter2 } from "@/content/chapters/chapter2";
 import { ChapterDocument, ChapterMeta, ContentBlock } from "@/types/chapter";
 
 /**
@@ -11,6 +12,7 @@ import { ChapterDocument, ChapterMeta, ContentBlock } from "@/types/chapter";
  */
 const STATIC_CHAPTERS: Record<number, ChapterDocument> = {
   1: chapter1,
+  2: chapter2,
 };
 
 /**

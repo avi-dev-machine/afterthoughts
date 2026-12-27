@@ -7,7 +7,8 @@
 ## Published Chapters
 
 - **Chapter 01 (`PUBLISHED`)**: [AI Should Be Our Calculator, Not Our Replacement](./CHAPTER_01.md) — Route: `/afterthoughts/chapter1`
-- **Chapters 02 – 24 (`UPCOMING`)**: Listed chronologically in `/chapters` and `/afterthoughts`.
+- **Chapter 02 (`PUBLISHED`)**: [Are We Measuring AI Progress All Wrong?](./CHAPTER_02.md) — Route: `/afterthoughts/chapter2`
+- **Chapters 03 – 24 (`UPCOMING`)**: Listed chronologically in `/chapters` and `/afterthoughts`.
 
 ## Routing & Extensible Architecture
 

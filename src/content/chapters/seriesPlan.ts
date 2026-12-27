@@ -24,7 +24,14 @@ export const SERIES_PLAN: ChapterMeta[] = [
     routePath: "/afterthoughts/chapter2",
     category: "EVALUATION & BENCHMARKS",
     title: "Are We Measuring AI Progress All Wrong?",
-    status: "upcoming",
+    subtitle:
+      "When every new model clears 90% on the leaderboard yet still breaks on Tuesday afternoon's real task, the problem may not be the model — it may be the ruler.",
+    editorialSummary:
+      "Public AI benchmarks were designed to track scientific capability, yet they have become marketing scoreboards. From Goodhart's Law and benchmark contamination to compounding errors in multi-step agents, this chapter examines why high leaderboard scores rarely translate into real-world reliability — and what practical evaluation should measure instead.",
+    publishedAt: "December 2026",
+    readingTime: "7 MIN READ",
+    wordCount: 1650,
+    status: "published",
   },
   {
     chapterNumber: 3,
